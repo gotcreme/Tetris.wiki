@@ -1,1 +1,1 @@
-![UML Class Diagram](http://cs622922.vk.me/v622922335/2ce75/ZsED9V93-0o.jpg)
+![UML Class Diagram](https://pp.vk.me/c624716/v624716335/3ceeb/KGPUKeEDjaw.jpg)
