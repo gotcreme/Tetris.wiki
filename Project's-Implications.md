@@ -25,3 +25,44 @@ Tetris – реалізація класичної гри тетріс.
 ***
 
 ## Experience/Challenges:
+
+### STAR #1
+**Situation:** 
+
+**Task:**
+
+**Action:** 
+
+**Result:**
+### STAR #2
+**Situation:** 
+
+**Task:**
+
+**Action:** 
+
+**Result:**
+### STAR #3
+**Situation:** 
+
+**Task:**
+
+**Action:** 
+
+**Result:**
+### STAR #4
+**Situation:** 
+
+**Task:**
+
+**Action:** 
+
+**Result:**
+### STAR #5
+**Situation:** 
+
+**Task:**
+
+**Action:** 
+
+**Result:**
